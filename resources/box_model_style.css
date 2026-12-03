@@ -1,0 +1,53 @@
+/*
+  white: #FFFFFF
+  accent 1: #245780
+  accent 2: #99501F
+*/
+
+body {
+    padding: 24px;
+}
+
+h1, h2, h3 {
+    color: #245780;
+}
+
+h1 {
+    text-align: center;
+}
+
+th, td {
+    border: #99501F solid 2px;
+    padding: 8px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+a {
+    color: #245780;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #99501F;
+}
+
+p.textcontent {
+    background-color: #245780;
+    color: #FFFFFF;
+    width: 500px;
+    padding: 20px;
+    border: #99501F dashed 5px;
+    margin: 30px;
+}
+
+div {
+    background-color: #245780;
+    width: 646px;
+    padding: 20px;
+    border: #99501F double 8px;
+    margin: 30px;
+}
